@@ -18,13 +18,15 @@ This means several things:
 2. We contribute different pieces of knowledge in a jigsaw puzzle manner
 to make the whole opinion work.
  
-This also solves several problems in one go:
+This format has several advantages:
  
-1. Provides your contributions long term meaning
-1. Promotes collaboration with fellow believers
-3. Prevents flame wars because antagonists share different canvases
-4. Prevents duplication of information since everyone writes in the same place
-5. Gives minority and majority opinions equal chance to shine
+1. Contributions have long term meaning
+1. Collaboration with fellow believers
+3. No flame wars because antagonists share different canvases
+4. No duplication of information since everyone writes in the same place
+5. Minority and majority opinions get equal chance to shine
+
+This way we create the big picture.
  
 When the big picture has been created, we can have some fun by creating 
 our manifestos. This is like choosing the parts of the picture that appeal to 
