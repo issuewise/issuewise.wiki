@@ -7,7 +7,7 @@ If you write a comment on facebook, you own that comment and no one else
 has the right to edit them.
  
 Issuewise is introducing the concept of 'shared canvas' which 
-goes away from this status quo. this means rather than having 
+goes away from this status quo. This means rather than having 
 different comment boxes for different people, we have a 
 'shared box' for everyone holding the same opinion on
 a topic. 
