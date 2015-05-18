@@ -1,5 +1,3 @@
-### What on earth is issuewise?
-
 [issuewise](htps://issuewise.org) is a website aimed at changing the way 
 we have discussions online. We want to make the process
 more meaningful, more enjoyable and more fruiitful.
